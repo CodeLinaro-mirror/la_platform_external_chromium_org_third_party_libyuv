@@ -24,9 +24,13 @@ GYP_COPIED_SOURCE_ORIGIN_DIRS :=
 
 LOCAL_SRC_FILES := \
 	third_party/libyuv/source/compare_neon.cc \
+	third_party/libyuv/source/compare_neon64.cc \
 	third_party/libyuv/source/rotate_neon.cc \
+	third_party/libyuv/source/rotate_neon64.cc \
 	third_party/libyuv/source/row_neon.cc \
-	third_party/libyuv/source/scale_neon.cc
+	third_party/libyuv/source/row_neon64.cc \
+	third_party/libyuv/source/scale_neon.cc \
+	third_party/libyuv/source/scale_neon64.cc
 
 
 # Flags passed to both C and C++ files.
